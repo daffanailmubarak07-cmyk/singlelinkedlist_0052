@@ -140,7 +140,8 @@ int main()
                 cout << "\nList kosong\n";
                 break;
             }
-cout << "\nMasukkan NIM yang akan dihapus: ";
+
+            cout << "\nMasukkan NIM yang akan dihapus: ";
             cin >> nim;
 
             if (mhs.delNode(nim))
